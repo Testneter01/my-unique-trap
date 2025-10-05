@@ -1,0 +1,20 @@
+ethereum_rpc = "https://ethereum-hoodi-rpc.publicnode.com"
+drosera_rpc = "https://relay.hoodi.drosera.io"
+eth_chain_id = 560048
+drosera_address = "0x91cB447BaFc6e0EA0F4Fe056F5a9b1F14bb06e5D"
+[traps]
+[traps.gas_price_mismatch_monitor]
+path = "out/MyUniqueTrap.sol/MyUniqueTrap.json"
+response_contract = "0xE3C7F4A9eaB46E25CDa64941ba7b0Fc0Ca30FFcD"
+response_function = "handleMismatch(bytes)"
+block_sample_size = 3
+cooldown_period_blocks = 12
+min_number_of_operators = 1
+max_number_of_operators = 3
+max_gas_limit = 800000
+max_gas_price = 100000000000  # 100 gwei
+priority = "medium"
+execution_timeout = 30
+private_trap = true
+whitelist = ["0xdA205e23e86721f93e1191749ac4D88489C9c3E8"]
+address = "0x3569227c55940490fdcac504ad7244ce16f164ce"
